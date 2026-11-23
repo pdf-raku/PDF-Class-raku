@@ -29,7 +29,7 @@ sub name(PDF::COS::Name() $_) { $_ }
 has PDF::Info $.Info is entry(:indirect);  #= (Optional; must be an indirect reference) The document’s information dictionary
 my subset CatalogLike of Associative where { .<Type> ~~ 'Catalog' };  # autoloaded PDF::Catalog
 has CatalogLike $.Root is entry(:required, :indirect, :alias<catalog>); #= The catalog dictionary for the PDF document contained in the file
-method page($_) is hidden-from-backtrace { self.Root.page($_) }
+method page($_) is hidden-from-backtrace { .isa('PDF::Page') ?? $_ !! self.Root.page($_) }
 
 has PDF::COS::Type::XRef $.XRefStm is entry; #= Only applicable to Hybrid cross reference streams 
 
