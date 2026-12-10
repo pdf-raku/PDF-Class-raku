@@ -54,6 +54,6 @@ has PDF::Action $.PC is entry(:alias<page-close>);     #= (Optional; PDF 1.5) An
 =para The action is executed before the C action in the page’s additional-
     actions dictionary (see Table 195), if present.
 
-has PDF::Action $.PV is entry(:alias<page-visable>);   #= (Optional; PDF 1.5) An action that is performed when the page containing the annotation becomes visible.
+has PDF::Action $.PV is entry(:alias<page-visible>);   #= (Optional; PDF 1.5) An action that is performed when the page containing the annotation becomes visible.
 
-has PDF::Action $.PI is entry(:alias<page-invisable>); #= (Optional; PDF 1.5) An action that is performed when the page containing the annotation is no longer visible in the conforming reader’s user interface.
+has PDF::Action $.PI is entry(:alias<page-invisible>); #= (Optional; PDF 1.5) An action that is performed when the page containing the annotation is no longer visible in the conforming reader’s user interface.

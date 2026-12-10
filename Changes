@@ -1,4 +1,6 @@
 {{$NEXT}}
+   - Correct PDF::Annot enumeration spelling AnnotInvisable -> AnnotInvisible.
+     Similar corrections PDF::Annot::Action aliases page-visible, page-invisible.
 
 0.6.0  2026-11-19T09:39:41+13:00
    - Backport Catalog page() method from PDF::API6. To provide a fully
